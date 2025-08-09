@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".LinearLayoutVerticleActivity3">
+
+    <SearchView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="40dp"
+        android:orientation="horizontal">
+
+        <ImageView
+
+            android:layout_width="161dp"
+            android:layout_height="250dp"
+            android:layout_marginRight="20dp"
+            android:layout_weight="0"
+            android:scaleType="center"
+            app:srcCompat="@drawable/avatar" />
+
+        <TextView
+
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_weight="1"
+            android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus sit amet ante enim. In hac habitasse platea dictumst. Phasellus congue libero nec leo egestas, eu porttitor purus ultricies. Sed sem enim, vestibulum eget erat interdum, viverra euismod felis. Cras at orci at enim faucibus tristique a et tellus. Phasellus eu accumsan eros. Maecenas in diam ac odio tempus varius a dapibus velit. Morbi hendrerit mauris vitae molestie condimentum. Fusce in suscipit odio. Donec in ante id metus lobortis maximus eget vitae magna. Mauris auctor velit eget sem finibus, sollicitudin semper metus porta. Nunc pretium interdum arcu, vitae cursus felis imperdiet ultricies."
+            android:textSize="27sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="40dp"
+        android:orientation="horizontal">
+
+        <ImageView
+
+            android:layout_width="161dp"
+            android:layout_height="250dp"
+            android:layout_marginRight="20dp"
+            android:layout_weight="0"
+            android:scaleType="center"
+            app:srcCompat="@drawable/avatar" />
+
+        <TextView
+
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_weight="1"
+            android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus sit amet ante enim. In hac habitasse platea dictumst. Phasellus congue libero nec leo egestas, eu porttitor purus ultricies. Sed sem enim, vestibulum eget erat interdum, viverra euismod felis. Cras at orci at enim faucibus tristique a et tellus. Phasellus eu accumsan eros. Maecenas in diam ac odio tempus varius a dapibus velit. Morbi hendrerit mauris vitae molestie condimentum. Fusce in suscipit odio. Donec in ante id metus lobortis maximus eget vitae magna. Mauris auctor velit eget sem finibus, sollicitudin semper metus porta. Nunc pretium interdum arcu, vitae cursus felis imperdiet ultricies."
+            android:textSize="27sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="40dp"
+        android:orientation="horizontal">
+
+        <ImageView
+
+            android:layout_width="161dp"
+            android:layout_height="250dp"
+            android:layout_marginRight="20dp"
+            android:layout_weight="0"
+            android:scaleType="center"
+            app:srcCompat="@drawable/avatar" />
+
+        <TextView
+
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_weight="1"
+            android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus sit amet ante enim. In hac habitasse platea dictumst. Phasellus congue libero nec leo egestas, eu porttitor purus ultricies. Sed sem enim, vestibulum eget erat interdum, viverra euismod felis. Cras at orci at enim faucibus tristique a et tellus. Phasellus eu accumsan eros. Maecenas in diam ac odio tempus varius a dapibus velit. Morbi hendrerit mauris vitae molestie condimentum. Fusce in suscipit odio. Donec in ante id metus lobortis maximus eget vitae magna. Mauris auctor velit eget sem finibus, sollicitudin semper metus porta. Nunc pretium interdum arcu, vitae cursus felis imperdiet ultricies."
+            android:textSize="27sp" />
+    </LinearLayout>
+
+</LinearLayout>

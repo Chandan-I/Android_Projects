@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Petow</string>
+    <string name="note1">1).Bike: ₹100 (Visiting charge)
+\n2).Car: ₹200 (Visiting charge)
+\n3).Truck and Bus: ₹500 (Visiting charge)
+\nNote: The repair cost will vary depending on the nature of the problem.</string>
+
+    <string name="towing">1).Bike: ₹100 (Visiting charge)
+\n2).Car: ₹200 (Visiting charge)
+\n3).Truck and Bus: ₹500 (Visiting charge)
+\nNote: The  cost will vary depending on the drop location .</string>
+
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

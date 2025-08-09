@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle"
+    >
+
+    <stroke
+        android:color="#F05454"
+        android:width="2dp"
+        android:dashGap="5dp"
+        android:dashWidth="5dp"
+        />
+    <corners
+        android:radius="5dp"
+        />
+    <solid
+        android:color="#D588FF"
+        />
+    <!--<gradient
+        android:startColor="#84CEEF"
+        android:endColor="#3547E2"
+        />   GRADIENT is used for multiple color-->
+</shape>

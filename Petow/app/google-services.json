@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824608694391",
+    "project_id": "petow1-b22e0",
+    "storage_bucket": "petow1-b22e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824608694391:android:8a1786ef4a17cf48ce6672",
+        "android_client_info": {
+          "package_name": "com.example.petow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxHDlMDNWgG5-jiH3UulrKKruFUjTSoJQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

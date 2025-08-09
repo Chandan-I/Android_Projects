@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ConsultRapidApp1</string>
+    <string name="consult_with_the_n_trusted_doctores">Consult With the\n<font color='#1FC29D'>Trusted Doctores</font></string>
+    <string name="text1">Fill your information below \n register for secure services</string>
+    <string name="text2">Welcome to my Application\n We provide the best Service</string>
+    <string name="text3">Fill your Biodata below, Register for secure services</string>
+</resources>

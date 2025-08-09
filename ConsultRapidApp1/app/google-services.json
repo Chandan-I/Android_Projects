@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1075019931413",
+    "project_id": "consultrapid1",
+    "storage_bucket": "consultrapid1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1075019931413:android:b3bde468fc75f28a1a131c",
+        "android_client_info": {
+          "package_name": "com.example.consultrapidapp1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA71y0gn3oaylkVUG8N-LDE64UA_jsmwIY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".admin.BillActivity"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvBillDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bill Details"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:paddingBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnDownload"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Download Bill"
+        android:textStyle="bold"
+        android:padding="10dp"
+        android:layout_marginTop="20dp"/>
+</LinearLayout>

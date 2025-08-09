@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+        <LinearLayout
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:paddingTop="60dp"
+            android:paddingLeft="14dp"
+            android:orientation="vertical"
+            android:background="#FB0303"
+            >
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                >
+                <EditText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="20dp"
+                    android:id="@+id/ht"
+                    android:hint="Enter your height (Centimeters)"
+                    android:textColorHint="@color/white"
+                    android:textColor="@color/white"
+                    android:background="@android:color/transparent"
+                    android:textSize="24sp" />
+
+                <EditText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter your weight (KGs)"
+                    android:id="@+id/wt"
+                    android:textColorHint="@color/white"
+                    android:background="@android:color/transparent"
+                    android:textColor="@color/white"
+                    android:textSize="24sp" />
+                <EditText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:hint="Result"
+                    android:textStyle="bold"
+                    android:layout_marginTop="20dp"
+                    android:textSize="24sp"
+                    android:textColorHint="@color/white"
+                    android:textColor="@color/white"
+                    android:id="@+id/rt"
+                    />
+                <EditText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:hint=""
+                    android:textStyle="bold"
+                    android:textSize="24sp"
+                    android:textColorHint="@color/white"
+                    android:textColor="@color/white"
+                    android:id="@+id/rt1"
+                    />
+            </LinearLayout>
+        </LinearLayout>
+
+    <Button
+        android:id="@+id/btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:background="#FB0303"
+        android:text="Calculate"
+        />
+
+</LinearLayout>
